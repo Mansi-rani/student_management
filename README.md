@@ -1,0 +1,24 @@
+# Student Management & CGPA Dashboard
+
+A Python-based Student Management System built using Streamlit and SQLite.
+
+## Features
+
+- Add students
+- View students
+- Delete students
+- Add subject marks
+- Calculate grades
+- Calculate SGPA
+- Student performance dashboard
+- SGPA visualization
+- SQLite database
+
+## Technologies Used
+
+- Python
+- Streamlit
+- SQLite
+- Pandas
+- Git
+- GitHub
